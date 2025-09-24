@@ -1,0 +1,5 @@
+2024-09-24 12:00:01 INFO Starting application server on port 8080
+2024-09-24 12:00:02 INFO Database connection established
+2024-09-24 12:01:15 WARN High memory usage detected: 85%
+2024-09-24 12:02:33 ERROR Failed to process request: timeout after 30s
+2024-09-24 12:03:45 INFO User authentication successful: user_123

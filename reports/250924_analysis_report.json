@@ -1,0 +1,50 @@
+[
+  {
+    "log_id": "invalid-path",
+    "file_path": "/non/existent/log.log",
+    "status": "FAILED",
+    "message": "Fichier introuvable.",
+    "error_details": "fichier introuvable: /non/existent/log.log - Le fichier spécifié n'existe pas",
+    "process_time": 0
+  },
+  {
+    "log_id": "empty-log",
+    "file_path": "test_logs/empty.log",
+    "status": "OK",
+    "message": "Fichier analysé avec succès (fichier vide).",
+    "error_details": "",
+    "process_time": 66
+  },
+  {
+    "log_id": "corrupted-log",
+    "file_path": "test_logs/corrupted.log",
+    "status": "FAILED",
+    "message": "Erreur lors du parsing du fichier.",
+    "error_details": "erreur de parsing sur test_logs/corrupted.log: Format de log non reconnu ou corrompu",
+    "process_time": 71
+  },
+  {
+    "log_id": "db-server-3",
+    "file_path": "test_logs/mysql_error.log",
+    "status": "OK",
+    "message": "Analyse terminée avec succès.",
+    "error_details": "",
+    "process_time": 71
+  },
+  {
+    "log_id": "web-server-1",
+    "file_path": "test_logs/access.log",
+    "status": "OK",
+    "message": "Analyse terminée avec succès.",
+    "error_details": "",
+    "process_time": 143
+  },
+  {
+    "log_id": "app-backend-2",
+    "file_path": "test_logs/errors.log",
+    "status": "OK",
+    "message": "Analyse terminée avec succès.",
+    "error_details": "",
+    "process_time": 161
+  }
+]

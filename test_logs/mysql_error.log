@@ -1,0 +1,5 @@
+2024-09-24 10:15:23 [ERROR] Access denied for user 'root'@'localhost' (using password: YES)
+2024-09-24 10:15:45 [WARNING] Table 'users' is marked as crashed and last (automatic?) repair failed
+2024-09-24 10:16:12 [ERROR] Got error 28 from storage engine
+2024-09-24 10:16:30 [INFO] MySQL: ready for connections
+2024-09-24 10:17:01 [ERROR] Deadlock found when trying to get lock; try restarting transaction
